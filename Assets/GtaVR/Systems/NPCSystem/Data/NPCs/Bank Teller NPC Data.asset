@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1434fbaf19c3d8c47be11172b1fafb78, type: 3}
+  m_Name: Bank Teller NPC Data
+  m_EditorClassIdentifier: 
+  npcName: Bank Teller
+  interactionCooldown: 2
+  sequenceGreetings: 1
+  greetings:
+  - Hello!
+  - Hi!
+  - Hey!
+  positiveResponses:
+  - Thanks!
+  - Great deal!
+  - I'll take it!
+  negativeResponses:
+  - Not interested.
+  - Maybe later.
+  - No thanks.
+  neutralResponses:
+  - Not interested.
+  - Maybe later.
+  - No thanks.
+  minTotalMoney: 50
+  maxTotalMoney: 1000
+  refillMoneyCooldown: 30
+  dropEntries:
+  - item: {fileID: 11400000, guid: b5d7c07d12b6f2445a2d0f1ee1391c5b, type: 2}
+    weight: 90

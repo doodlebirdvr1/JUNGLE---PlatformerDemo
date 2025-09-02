@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c9b9954bf654c769a1f771625db60cb, type: 3}
+  m_Name: Seed Mid Weed Tradable Data
+  m_EditorClassIdentifier: 
+  tradableItemName: Seed Drug 2
+  sellerPrefab: {fileID: 3848322923273494764, guid: b4152b2cfb32c0c4ba8f2ab7a1e9a944,
+    type: 3}
+  prefab: {fileID: 6770684776531031076, guid: 5013273466783f74f9044549603cf92b, type: 3}
+  buyCost: 10
+  sellCost: 20

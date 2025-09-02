@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd1f9af8e8b68484e8bd142300fa9e6b, type: 3}
+  m_Name: CarDamageDataBody
+  m_EditorClassIdentifier: 
+  impactToDamage:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 2000
+      value: 0
+      inSlope: 0.001852733
+      outSlope: 0.001852733
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 9015.471
+      value: 12.997794
+      inSlope: 0.005782702
+      outSlope: 0.005782702
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.050530788
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  damageMultiplier: 1

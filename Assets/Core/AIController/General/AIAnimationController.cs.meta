@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4a68757f2e7cf68478b255586cd12bff
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _controller: {instanceID: 0}
+  - _animator: {instanceID: 0}
+  - _ragdollActivator: {instanceID: 0}
+  - _smokePrefab: {fileID: 5917589227194855430, guid: 7fc10795f3bd6a549a1569ccf569b6d0,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

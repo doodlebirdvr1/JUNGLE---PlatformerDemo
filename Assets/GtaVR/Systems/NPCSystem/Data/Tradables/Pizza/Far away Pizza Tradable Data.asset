@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c9b9954bf654c769a1f771625db60cb, type: 3}
+  m_Name: Far away Pizza Tradable Data
+  m_EditorClassIdentifier: 
+  tradableItemName: Pizza
+  sellerPrefab: {fileID: 3848322923273494764, guid: 398b7f59b16094c4bab56d1648ea9812,
+    type: 3}
+  prefab: {fileID: 2981827517473559185, guid: 2acb74ae8bd37d94d8083b963cc56248, type: 3}
+  buyCost: 0
+  sellCost: 100

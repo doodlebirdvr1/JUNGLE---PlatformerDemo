@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 507cf8d36b7bb0a488c6cadb984bd825, type: 3}
+  m_Name: Pizza Buyer NPC Data
+  m_EditorClassIdentifier: 
+  npcName: Pizza lover
+  interactionCooldown: 3
+  sequenceGreetings: 0
+  greetings:
+  - I love pizza!
+  - I ordered pizza!
+  - Pizza pickup over here!
+  positiveResponses:
+  - Great job, thanks for the pizza!
+  - Thanks for the delivery.
+  negativeResponses:
+  - My poor pizza!
+  neutralResponses:
+  - Not interested.
+  - Maybe later.
+  - No thanks.
+  drugPreferences:
+  - tradableData: {fileID: 11400000, guid: 80db2ca4142315748ad324ad52e567d9, type: 2}
+    buyChance: 1
+    callCopChance: 0

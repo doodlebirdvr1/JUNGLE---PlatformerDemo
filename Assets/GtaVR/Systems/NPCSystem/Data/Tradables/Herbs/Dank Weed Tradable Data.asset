@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c9b9954bf654c769a1f771625db60cb, type: 3}
+  m_Name: Dank Weed Tradable Data
+  m_EditorClassIdentifier: 
+  tradableItemName: Drug 3
+  sellerPrefab: {fileID: 3848322923273494764, guid: 1e33f1a5a775aa547a700be83122fd3d,
+    type: 3}
+  prefab: {fileID: 3687436693843500439, guid: 3fd87c5e326326543b2cb1d750f54855, type: 3}
+  buyCost: 500
+  sellCost: 1000

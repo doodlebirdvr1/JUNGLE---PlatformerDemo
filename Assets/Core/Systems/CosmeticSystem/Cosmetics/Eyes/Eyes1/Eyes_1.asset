@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eda6325b9bd516d4889800fd66d06cd3, type: 3}
+  m_Name: Eyes_1
+  m_EditorClassIdentifier: 
+  <playfabID>k__BackingField: 9d7ecad1-25d9-4165-81a6-d70e6618a62b
+  <stackId>k__BackingField: default
+  cosmeticsID: Eyes_1
+  cosmeticsName: Aviator Glasses
+  cosmeticsPrice: 3000
+  cosmeticType: 4
+  cosmeticsSprite: {fileID: 0}
+  cosmeticsPrefab:
+    m_AssetGUID: 0d0b74c534fd2a443b52accf787544b1
+    m_SubObjectName: 
+    m_SubObjectType: 
+    m_EditorAssetChanged: 0
+  othercosmeticsObject: {fileID: 0}
+  cosmeticsSkinMaterial: {fileID: 0}
+  eyeSkinMaterial: {fileID: 0}
+  isVisible: 0
+  canSavePlayerPref: 1

@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mask_HandR
+  m_Mask: 00000000000000000000000000000000000000000000000000000000010000000100000000000000000000000000000000000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: Armature
+    m_Weight: 0
+  - m_Path: Armature/Spine
+    m_Weight: 0
+  - m_Path: Armature/Spine/Head
+    m_Weight: 0
+  - m_Path: Armature/Spine/Head/eyebrow.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Head/eyebrow.R
+    m_Weight: 0
+  - m_Path: Armature/Spine/Head/Head_end
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L/Index_base.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L/Index_base.L/Index_middle.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L/Index_base.L/Index_middle.L/Index_tip.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L/Pinky_base.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L/Pinky_base.L/Pinky_middle.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L/Pinky_base.L/Pinky_middle.L/Pinky_tip.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L/Thumb_base.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L/Thumb_base.L/Thumb_middle.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.L/Upper_arm.L/Foreare.L/Hand.L/Thumb_base.L/Thumb_middle.L/Thumb_tip.L
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.R
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R
+    m_Weight: 0
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R
+    m_Weight: 1
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R/Index_base.R
+    m_Weight: 1
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R/Index_base.R/Index_middle.R
+    m_Weight: 1
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R/Index_base.R/Index_middle.R/Index_tip.R
+    m_Weight: 1
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R/Pinky_base.R
+    m_Weight: 1
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R/Pinky_base.R/Pinky_middle.R
+    m_Weight: 1
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R/Pinky_base.R/Pinky_middle.R/Pinky_tip.R
+    m_Weight: 1
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R/Thumb_base.R
+    m_Weight: 1
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R/Thumb_base.R/Thumb_middle.R
+    m_Weight: 1
+  - m_Path: Armature/Spine/Shoulder.R/Upper_arm.R/Foreare.R/Hand.R/Thumb_base.R/Thumb_middle.R/Thumb_tip.R
+    m_Weight: 1
+  - m_Path: Player_arms
+    m_Weight: 0
+  - m_Path: Player_body
+    m_Weight: 0
+  - m_Path: Player_face
+    m_Weight: 0

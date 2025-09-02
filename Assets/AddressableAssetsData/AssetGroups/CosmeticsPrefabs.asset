@@ -1,0 +1,145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: CosmeticsPrefabs
+  m_EditorClassIdentifier: 
+  m_GroupName: CosmeticsPrefabs
+  m_Data:
+    m_SerializedData: []
+  m_GUID: f478f5ff508a89e4ea6a8eb4d677d192
+  m_SerializeEntries:
+  - m_GUID: 0d0b74c534fd2a443b52accf787544b1
+    m_Address: P_Eyes1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 152f6e372e469c543ae27a81cc2177d9
+    m_Address: P_Hat5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a19455e79a4c6d4ab60405b15477538
+    m_Address: P_Hat6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37c860e092939414590cb828c34ec123
+    m_Address: P_Hat14
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 42fc53235ec36d94dba1900780676ff3
+    m_Address: P_Badge2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a7494fa35f53fa40891b3e7e3293944
+    m_Address: P_Hat10
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 506da428dfe18aa41b7dc3fcacc5bfd3
+    m_Address: P_Badge1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60318f725b1ffc444835ab2b331cbc39
+    m_Address: P_Hat9
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 79d369471db845444b27a1b8aa5b57dc
+    m_Address: P_Mouth2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80605e969a51abe418dab5ef5049bf8e
+    m_Address: P_Hat8
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 938ae9559a4d65747b07ad1e3970d893
+    m_Address: P_Hat11
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e0cd3813d26f3046a5aee3087d9af86
+    m_Address: P_Mouth1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e4e4a18f7ec6f74a8d70d28f37cd6d2
+    m_Address: P_Hat13
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a30cc81de9ba38d429b4a89970af99cb
+    m_Address: P_Eyes0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b2a4bf97c771d164097d6e7965f5df85
+    m_Address: P_Hat3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b9aa4b08c22bc6342af5496f10a2c778
+    m_Address: P_Hat7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbba1e2241b5ec54599387ea4059677b
+    m_Address: P_Hat0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c6d0e235d8dcd2647abf68470e63f3f4
+    m_Address: P_Hat4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d943f5da10f21a149b9e8f3afc6125b9
+    m_Address: P_Hat2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e35d0f73fce45fd46952a88b50ec6516
+    m_Address: P_Hat12
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 020acc63f87375f4a9285f15fad0ddf0, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5fc21417938700a45b76a69872718aff, type: 2}
+    - {fileID: 11400000, guid: 5d13860f3e7949c4c834cac9050a18d3, type: 2}

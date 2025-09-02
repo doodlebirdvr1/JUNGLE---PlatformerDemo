@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8104369777086603296
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 78513041233679921}
+  - component: {fileID: 4891323538557958952}
+  m_Layer: 0
+  m_Name: ConnectionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &78513041233679921
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8104369777086603296}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.16394807, y: 2.0507395, z: -1.3648851}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4891323538557958952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8104369777086603296}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a94ba7af275d6e44a085ba47050b19c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _sessionConfig: {fileID: 11400000, guid: 1005a67d6d48b0e4fafbbd26e3eb4e70, type: 2}
+  userPrefab: {fileID: 1525347694325986942, guid: 37417345c7beb9046b9bbd78bd8ac286,
+    type: 3}
+  networkRunnerPrefab: {fileID: 1904851037745788841, guid: 025da1dafe7b08b43b67ffc4420f2b49,
+    type: 3}
+  OnConnect:
+    m_PersistentCalls:
+      m_Calls: []
+  OnLocalPlayerJoin:
+    m_PersistentCalls:
+      m_Calls: []
+  OnLocalPlayerLeave:
+    m_PersistentCalls:
+      m_Calls: []
+  OnAnyPlayerJoin:
+    m_PersistentCalls:
+      m_Calls: []
+  OnAnyPlayerLeave:
+    m_PersistentCalls:
+      m_Calls: []
+  OnDisconnectAndShutdown:
+    m_PersistentCalls:
+      m_Calls: []
+  initializedRunner: {fileID: 0}
+  currConnectionStatus: 0
+  currSessionName: 
+  currentSessionName: 

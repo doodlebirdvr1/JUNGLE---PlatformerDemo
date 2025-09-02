@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c9b9954bf654c769a1f771625db60cb, type: 3}
+  m_Name: Bat Frying Pan Tradable Data
+  m_EditorClassIdentifier: 
+  tradableItemName: Spikes
+  sellerPrefab: {fileID: 5773471055322115367, guid: bbdba1e7d58dbef4e8ec032f1c0948ac,
+    type: 3}
+  prefab: {fileID: 6251513479758645953, guid: c3e4b03b62558304097983819e473bbd, type: 3}
+  buyCost: 500
+  sellCost: 10

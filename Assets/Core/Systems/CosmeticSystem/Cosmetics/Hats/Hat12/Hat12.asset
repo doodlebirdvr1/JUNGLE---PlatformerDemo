@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eda6325b9bd516d4889800fd66d06cd3, type: 3}
+  m_Name: Hat12
+  m_EditorClassIdentifier: 
+  <playfabID>k__BackingField: 5eda0f07-ed80-4d51-9375-72a3c47b0ebb
+  cosmeticsID: Hat_12
+  cosmeticsName: Orange Gang Cap
+  cosmeticsPrice: 2000
+  cosmeticType: 0
+  cosmeticsSprite: {fileID: 0}
+  cosmeticsPrefab:
+    m_AssetGUID: e35d0f73fce45fd46952a88b50ec6516
+    m_SubObjectName: 
+    m_SubObjectType: 
+    m_EditorAssetChanged: 0
+  othercosmeticsObject: {fileID: 0}
+  cosmeticsSkinMaterial: {fileID: 0}
+  eyeSkinMaterial: {fileID: 0}
+  isVisible: 0
+  canSavePlayerPref: 1

@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6351677879536090992
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1191105868940145455, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: npcData
+      value: 
+      objectReference: {fileID: 11400000, guid: 986bb3b0048cbd74a871138c2b52c2ec,
+        type: 2}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4031805351801874399, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4092471464427684830, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: d332ea0bd5bc79e45bb0c6979c2d7c45, type: 2}
+    - target: {fileID: 4746375577629726595, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380168725483886537, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: m_Name
+      value: TruckCarDealership Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8689061087147204410, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: carType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8689061087147204410, guid: bd50cf625aad41b478d8f022fa00a0b8,
+        type: 3}
+      propertyPath: _storeData
+      value: 
+      objectReference: {fileID: 11400000, guid: 0aa9778d0890b82409b69c700429daaf,
+        type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bd50cf625aad41b478d8f022fa00a0b8, type: 3}

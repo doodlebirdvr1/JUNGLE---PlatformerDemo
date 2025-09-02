@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96a9440b64b207141a0b0f6842fb8cd7, type: 3}
+  m_Name: PurchasableData
+  m_EditorClassIdentifier: 
+  <playfabID>k__BackingField: 9e2fac8d-2da7-418b-ab34-a54d84d79284
+  price: 0

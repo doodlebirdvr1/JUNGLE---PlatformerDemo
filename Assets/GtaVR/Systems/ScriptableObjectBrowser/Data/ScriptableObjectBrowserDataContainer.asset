@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4587674a315b509459ad6f9847605cb3, type: 3}
+  m_Name: ScriptableObjectBrowserDataContainer
+  m_EditorClassIdentifier: 
+  data:
+  - name: Police AI
+    scriptableObjects:
+    - {fileID: 11400000, guid: cebc43420a3dd4f4e84e81f34bc26d66, type: 2}
+    - {fileID: 11400000, guid: 33dedefde84d34f42ac2626351083260, type: 2}
+    - {fileID: 11400000, guid: 34850408dc4243e4ba7133684bdea093, type: 2}
+    - {fileID: 11400000, guid: 53594a299a288644890067003ed8fffe, type: 2}
+    - {fileID: 11400000, guid: c627dcb33dd4a6b429252db65c7d7030, type: 2}
+  - name: Bat
+    scriptableObjects:
+    - {fileID: 11400000, guid: 0db5a4bc1d2dbc1409e8e0840c57949c, type: 2}
+  - name: HybridLocomotion
+    scriptableObjects:
+    - {fileID: 11400000, guid: eb6befae1adee934f89a603d2013a50f, type: 2}
+  - name: Office Worker Civilian
+    scriptableObjects:
+    - {fileID: 11400000, guid: b75106690c94dd744bc26bdcf486c66f, type: 2}
+    - {fileID: 11400000, guid: be0a09af4cc76e243a5bb0ed32982090, type: 2}
+  - name: Bank Teller Civilian
+    scriptableObjects:
+    - {fileID: 11400000, guid: 143591255ce0768448c9fcce5086145f, type: 2}
+    - {fileID: 11400000, guid: 390f8e6cfaed74a4c9fdf8c09e5182a5, type: 2}
+  - name: Drug Dealer - Cheap Weed
+    scriptableObjects:
+    - {fileID: 11400000, guid: 3d60b0143c457a146a292dc5183de901, type: 2}
+    - {fileID: 11400000, guid: 107bfcfdf4a96c147a82f52b289f3beb, type: 2}
+    - {fileID: 11400000, guid: 30402d0ac499b2649983c9853c96a8ce, type: 2}
+  - name: Drug Dealer - Mid Weed
+    scriptableObjects:
+    - {fileID: 11400000, guid: 0841d389d2293fc429a552bc2e0c5be0, type: 2}
+    - {fileID: 11400000, guid: 107bfcfdf4a96c147a82f52b289f3beb, type: 2}
+    - {fileID: 11400000, guid: af30c26c03c12bc43a0d40bf781448fa, type: 2}
+  - name: Drug Dealer - Dank Weed
+    scriptableObjects:
+    - {fileID: 11400000, guid: 0b62ed8be2ac3184cac301f6f62fc7a2, type: 2}
+    - {fileID: 11400000, guid: 107bfcfdf4a96c147a82f52b289f3beb, type: 2}
+    - {fileID: 11400000, guid: 7906daa9987ead3409e12fb838573717, type: 2}
+  - name: Pizza Seller
+    scriptableObjects:
+    - {fileID: 11400000, guid: b59612f626d32904caa0207b4c061a8f, type: 2}
+    - {fileID: 11400000, guid: 44c2d77860b31834d94d2a221afa6439, type: 2}
+    - {fileID: 11400000, guid: ea90abad42dcd1244bf98a7759826180, type: 2}
+  - name: Drug Buyer
+    scriptableObjects:
+    - {fileID: 11400000, guid: 1215c35f6b90e7848b65bb49f1b5ba7f, type: 2}
+    - {fileID: 11400000, guid: 998628b74f70e7f468b9d105c883bc74, type: 2}
+  - name: Bat Seller
+    scriptableObjects:
+    - {fileID: 11400000, guid: dcea7e80b1a38314580c305f44f20fd5, type: 2}
+    - {fileID: 11400000, guid: bd0fe0555eee62d46a50571f9957d254, type: 2}
+    - {fileID: 11400000, guid: 25adfffcfe7f8cc4a9929a962cc7ab7a, type: 2}
+    - {fileID: 11400000, guid: 0db5a4bc1d2dbc1409e8e0840c57949c, type: 2}
+  - name: Car Seller - Green
+    scriptableObjects:
+    - {fileID: 11400000, guid: 87bb93bfa70593b4e8ac509b58d3251f, type: 2}
+    - {fileID: 11400000, guid: 044395317128ede45a2e1640438861f9, type: 2}
+    - {fileID: 11400000, guid: e490d759e2ae990448da0bb6c9c9d89a, type: 2}
+    - {fileID: 11400000, guid: 1870d0590ac855048aafe4f6ec20e423, type: 2}
+  - name: Car Seller - Truck
+    scriptableObjects:
+    - {fileID: 11400000, guid: 87bb93bfa70593b4e8ac509b58d3251f, type: 2}
+    - {fileID: 11400000, guid: 986bb3b0048cbd74a871138c2b52c2ec, type: 2}
+    - {fileID: 11400000, guid: 0aa9778d0890b82409b69c700429daaf, type: 2}
+    - {fileID: 11400000, guid: 0d8b4e40074074543acf20f8e06734a0, type: 2}
+  - name: Car Seller - Red
+    scriptableObjects:
+    - {fileID: 11400000, guid: 87bb93bfa70593b4e8ac509b58d3251f, type: 2}
+    - {fileID: 11400000, guid: d45de890656ddeb4eb4a48a6303174fa, type: 2}
+    - {fileID: 11400000, guid: 157e0c6a7c4f4324cb29863da226494f, type: 2}
+    - {fileID: 11400000, guid: 7c966f765fbde6346a2390ad9fe13b2b, type: 2}
+  - name: Car Seller - Blue
+    scriptableObjects:
+    - {fileID: 11400000, guid: 87bb93bfa70593b4e8ac509b58d3251f, type: 2}
+    - {fileID: 11400000, guid: 79c4f4580093309489bd04165276d009, type: 2}
+    - {fileID: 11400000, guid: b15dba608c183494ab317e0d2c84d4cd, type: 2}
+    - {fileID: 11400000, guid: b52dc441652ecaf4b89e0cb06ff4c8ad, type: 2}
+  - name: Seed Seller
+    scriptableObjects:
+    - {fileID: 11400000, guid: 05a664787b72eea4687ac9f8a0f4930b, type: 2}
+    - {fileID: 11400000, guid: 2c2d208ef5cb170408caa61c41bfb134, type: 2}
+    - {fileID: 11400000, guid: c06e4af4865d28146ac4d5eb253d0cbf, type: 2}
+  - name: Cheap Weed
+    scriptableObjects:
+    - {fileID: 11400000, guid: 39e937b73624e1b4c880bfefe026282a, type: 2}
+    - {fileID: 11400000, guid: a5f08f70d763b02449dacd6d65e6b4c0, type: 2}
+    - {fileID: 11400000, guid: 886632e5aa81f2144b640b8145973fd4, type: 2}
+  - name: Mid Weed
+    scriptableObjects:
+    - {fileID: 11400000, guid: 52c8a0b5fee3950499d62003e42f9db1, type: 2}
+    - {fileID: 11400000, guid: 19b422fba9afdde4fac7b0f5cbd8f19a, type: 2}
+    - {fileID: 11400000, guid: 1e48b56428a2f994183ba65cda9fc540, type: 2}
+  - name: Dank Weed
+    scriptableObjects:
+    - {fileID: 11400000, guid: 3b908c1bb11ed0440bf85dd00d2a34fa, type: 2}
+    - {fileID: 11400000, guid: b6cea83073596d743a968bd915790738, type: 2}
+    - {fileID: 11400000, guid: 118745110bd2a014bb57d391e645fa63, type: 2}

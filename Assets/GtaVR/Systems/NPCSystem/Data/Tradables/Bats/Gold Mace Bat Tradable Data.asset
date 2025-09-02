@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c9b9954bf654c769a1f771625db60cb, type: 3}
+  m_Name: Gold Mace Bat Tradable Data
+  m_EditorClassIdentifier: 
+  tradableItemName: Gold Mace
+  sellerPrefab: {fileID: 3278967064203447126, guid: 42af10380f02bef49aac90aa01e30d99,
+    type: 3}
+  prefab: {fileID: 5198727480342604303, guid: 4824813af40ec3940adbc26858101b2b, type: 3}
+  buyCost: 1000
+  sellCost: 10

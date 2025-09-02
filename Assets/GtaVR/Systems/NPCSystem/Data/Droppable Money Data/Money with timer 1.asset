@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c985f975de424004a924f44f126bb6aa, type: 3}
+  m_Name: Money with timer 1
+  m_EditorClassIdentifier: 
+  prefab: {fileID: 7528366506538773048, guid: 16dd40d66ca1d4c4ebcebfd93d2cc11b, type: 3}
+  pickupSound: {fileID: 8300000, guid: 919ee8e6b5ddf714288707ee9353f301, type: 3}
+  minValue: 500
+  maxValue: 1000
+  timeBeforePickup: 1

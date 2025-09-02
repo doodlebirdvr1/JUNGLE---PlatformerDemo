@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eda6325b9bd516d4889800fd66d06cd3, type: 3}
+  m_Name: Hat4
+  m_EditorClassIdentifier: 
+  <playfabID>k__BackingField: ccf6acc9-d7e2-4364-ba90-2f5bbd114ad4
+  cosmeticsID: Hat_4
+  cosmeticsName: Police Hat
+  cosmeticsPrice: 6000
+  cosmeticType: 0
+  cosmeticsSprite: {fileID: 0}
+  cosmeticsPrefab:
+    m_AssetGUID: c6d0e235d8dcd2647abf68470e63f3f4
+    m_SubObjectName: 
+    m_SubObjectType: 
+    m_EditorAssetChanged: 0
+  othercosmeticsObject: {fileID: 0}
+  cosmeticsSkinMaterial: {fileID: 0}
+  eyeSkinMaterial: {fileID: 0}
+  isVisible: 0
+  canSavePlayerPref: 1

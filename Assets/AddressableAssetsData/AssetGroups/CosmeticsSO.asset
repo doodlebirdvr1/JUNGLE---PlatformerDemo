@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: CosmeticsSO
+  m_EditorClassIdentifier: 
+  m_GroupName: CosmeticsSO
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 7a787d02057ed4d4c8b4d7acffaf63f0
+  m_SerializeEntries:
+  - m_GUID: 0a11f20d390f214408041a2f6242150e
+    m_Address: Eyes_0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0aee6aa286b7ffe4b8881dcc137ad362
+    m_Address: Shirt_0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22fdb8daf0e6b5145822360b7b26ad4a
+    m_Address: Shirt_5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27ffff94c215dbd479a043d669eb2ebb
+    m_Address: Hat_7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f8a680a7187b4146bd967f47e2c7fd3
+    m_Address: Hat_13
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4486ee7d2def174478479872384fe7d4
+    m_Address: Hat_14
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 476dbe515df0d054488f46e89c659697
+    m_Address: Mouth_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e907fead92a0d949916e14ca9c1cd8d
+    m_Address: Hat_11
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55dfba166b089fe4c99a9e6699e94ac4
+    m_Address: Eyes_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58a335e5556bce24cba46a0979298691
+    m_Address: Badge_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59d790b6913187947aad51d5cb7593c0
+    m_Address: Hat_12
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b441abefc6d90f4aa950c032b3b2531
+    m_Address: Hat_6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e7fd05d6c3a7954ebf8f65485395508
+    m_Address: Hat_9
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7eef1c6172c91cd41bce2d1e870df2c3
+    m_Address: Shirt_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82911ad26d643e94f8258c46aff90a45
+    m_Address: Hat_5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9006484d9b56f974fb6dce0f0612e5f0
+    m_Address: Shirt_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a204459b05bb22841b347a127fafed1c
+    m_Address: Hat_10
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac234ba0606e65a4c87a1f8d53220a9f
+    m_Address: Badge_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c37882d15fa14994cbff0585a06a530d
+    m_Address: Hat_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7ba438b297b3c34497b41fd67b12a13
+    m_Address: Shirt_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8c3dec52bc76fe429d1b95aa8b4b14b
+    m_Address: Hat_8
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3fde67e2808dac4f9b7c05d8d0e7ba6
+    m_Address: Mouth_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb0f10da1c814c044884258f35305c26
+    m_Address: Shirt_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Cosmetic
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 020acc63f87375f4a9285f15fad0ddf0, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 904038dfa0a70b141a3ad591a736f21d, type: 2}
+    - {fileID: 11400000, guid: a033135ef3d9cfb4ea69f730536dd226, type: 2}

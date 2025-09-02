@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eda6325b9bd516d4889800fd66d06cd3, type: 3}
+  m_Name: Eyes_0
+  m_EditorClassIdentifier: 
+  <playfabID>k__BackingField: 49831d25-c6d0-48ee-b15e-a62c5204173e
+  cosmeticsID: Eyes_0
+  cosmeticsName: MinecraftGlasses
+  cosmeticsPrice: 7500
+  cosmeticType: 4
+  cosmeticsSprite: {fileID: 0}
+  cosmeticsPrefab:
+    m_AssetGUID: a30cc81de9ba38d429b4a89970af99cb
+    m_SubObjectName: 
+    m_SubObjectType: 
+    m_EditorAssetChanged: 0
+  othercosmeticsObject: {fileID: 0}
+  cosmeticsSkinMaterial: {fileID: 0}
+  eyeSkinMaterial: {fileID: 0}
+  isVisible: 0
+  canSavePlayerPref: 1

@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8705320739982472166
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7929416679620531534}
+  - component: {fileID: 3114480327277664331}
+  - component: {fileID: 8741192954509727293}
+  - component: {fileID: 8394995098157725849}
+  m_Layer: 12
+  m_Name: Taser
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7929416679620531534
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8705320739982472166}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.81, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3114480327277664331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8705320739982472166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d3a3fa0fdcd3aa4f881f9a65ef3fe3a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isReady: 1
+  cooldown: 3
+  _projectileSpeed: 23
+  _playerSpeedMultiplier: 0.5
+  _effectDuration: 1.5
+  _networkObject: {fileID: 0}
+  _detectionHandler: {fileID: 8741192954509727293}
+  _lineOfSightDetector: {fileID: 8394995098157725849}
+  _projectilePrefab: {fileID: 3376143367675764146, guid: 049f9ce39eec1424dba535a5fcf21883,
+    type: 3}
+--- !u!114 &8741192954509727293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8705320739982472166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1979b77e3ff4d0b4e99003280f6a7b06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _detector: {fileID: 8394995098157725849}
+  _autoDetect: 0
+  _detectionFrequency: 0
+--- !u!114 &8394995098157725849
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8705320739982472166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e0b01a714a39bd43b4f800bb328d4c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _lineOfSightData: {fileID: 11400000, guid: c627dcb33dd4a6b429252db65c7d7030, type: 2}
+  _center: {fileID: 7929416679620531534}
+  _range: 20
+  _angle: 90
+  <interactionLayerMask>k__BackingField:
+    serializedVersion: 2
+    m_Bits: 4196353
+  _gizmoColor: {r: 0, g: 0.8245816, b: 1, a: 1}
+  _gizmoResolution: 10
